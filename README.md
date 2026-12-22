@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Om2004-del/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Om2004-del/DSA/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/Om2004-del/DSA/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Om2004-del/DSA/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/Om2004-del/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Om2004-del/DSA/tree/master/0040-combination-sum-ii) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Om2004-del/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Om2004-del/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Om2004-del/DSA/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/Om2004-del/DSA/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Om2004-del/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0031-next-permutation](https://github.com/Om2004-del/DSA/tree/master/0031-next-permutation) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Om2004-del/DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Om2004-del/DSA/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/Om2004-del/DSA/tree/master/0018-4sum) |
 | [0354-russian-doll-envelopes](https://github.com/Om2004-del/DSA/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/Om2004-del/DSA/tree/master/0368-largest-divisible-subset) |
 | [0658-find-k-closest-elements](https://github.com/Om2004-del/DSA/tree/master/0658-find-k-closest-elements) |
